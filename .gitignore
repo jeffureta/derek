@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+
+# Secrets & local env
+.env
+.env.*
+*.token
+
+# Media & project renders
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.flac
+projects/*/raw/
+projects/*/renders/
+
+# macOS
+.DS_Store

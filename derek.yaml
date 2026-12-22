@@ -1,0 +1,13 @@
+llm:
+  provider: openrouter          # openrouter | ollama
+  model: openrouter/free        # fallback: google/gemma-4-31b-it:free
+  ollama_model: llama3.2
+  ollama_url: http://localhost:11434
+video:
+  aspect_ratios: ["16:9"]       # extensible to ["16:9", "9:16"]
+  fps: 30
+  resolution_16_9: "1920x1080"
+effects:
+  ntsc_preset: "presets/interstellar.json"
+  apply_to: ["camera"]          # never apply to diagram
+  telemetry_prefix: "TX-04"
